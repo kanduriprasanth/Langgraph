@@ -1,0 +1,10 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "hello": "hello:graph",
+    "conditional": "conditional:graph",
+    "loops": "loops:graph",
+    "react_demo":"./react_demo.py:compile_graph"
+  },
+  "env": ".env"
+}
